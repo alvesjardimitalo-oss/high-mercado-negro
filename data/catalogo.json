@@ -2,7 +2,7 @@
   "meta": {
     "titulo": "Mercado Negro",
     "subtitulo": "High Roleplay",
-    "atualizado_em": "2026-11-18T21:19:03-03:00",
+    "atualizado_em": "2026-11-28T02:04:25-03:00",
     "publicado_por": "Italo Alves - Sênior Ilegal",
     "moeda": "BRL",
     "aviso": "Preços referentes exclusivamente à economia fictícia do High Roleplay / FiveM.",
@@ -475,7 +475,7 @@
       "item": "TABLET DESCARTÁVEL",
       "parceria": 12000,
       "pista": 12960,
-      "status": "ativo",
+      "status": "inativo",
       "destaque": false,
       "ordem": 21,
       "imagem": "racestablet.png"
@@ -798,5 +798,19 @@
       }
     ]
   },
-  "historico": []
+  "historico": [
+    {
+      "em": "2026-11-28T02:04:25-03:00",
+      "por": "Italo Alves - Sênior Ilegal",
+      "mudancas": [
+        {
+          "tipo": "removido",
+          "categoria": "MECÂNICA ILEGAL",
+          "item": "TABLET DESCARTÁVEL",
+          "parceria_antes": 12000,
+          "pista_antes": 12960
+        }
+      ]
+    }
+  ]
 }
