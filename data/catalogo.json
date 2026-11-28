@@ -2,7 +2,7 @@
   "meta": {
     "titulo": "Mercado Negro",
     "subtitulo": "High Roleplay",
-    "atualizado_em": "2026-11-28T02:12:23-03:00",
+    "atualizado_em": "2026-11-28T02:20:13-03:00",
     "publicado_por": "Italo Alves - Sênior Ilegal",
     "moeda": "BRL",
     "aviso": "Preços referentes exclusivamente à economia fictícia do High Roleplay / FiveM.",
@@ -700,7 +700,7 @@
       "item": "TABLET DESCARTÁVEL",
       "parceria": 12000,
       "pista": 15000,
-      "status": "inativo",
+      "status": "ativo",
       "destaque": false,
       "ordem": 21,
       "imagem": "racestablet.png",
@@ -745,7 +745,7 @@
       "item": "NOTEBOOK",
       "parceria": 10000,
       "pista": 12500,
-      "status": "ativo",
+      "status": "inativo",
       "destaque": false,
       "ordem": 24,
       "imagem": "notebook.png",
@@ -1169,6 +1169,26 @@
     ]
   },
   "historico": [
+    {
+      "em": "2026-11-28T02:20:13-03:00",
+      "por": "Italo Alves - Sênior Ilegal",
+      "mudancas": [
+        {
+          "tipo": "novo",
+          "categoria": "MECÂNICA ILEGAL",
+          "item": "TABLET DESCARTÁVEL",
+          "parceria": 12000,
+          "pista": 15000
+        },
+        {
+          "tipo": "removido",
+          "categoria": "MECÂNICA ILEGAL",
+          "item": "NOTEBOOK",
+          "parceria_antes": 10000,
+          "pista_antes": 12500
+        }
+      ]
+    },
     {
       "em": "2026-11-28T02:12:23-03:00",
       "por": "Italo Alves - Sênior Ilegal",
