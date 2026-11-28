@@ -2,7 +2,7 @@
   "meta": {
     "titulo": "Mercado Negro",
     "subtitulo": "High Roleplay",
-    "atualizado_em": "2026-11-28T02:20:13-03:00",
+    "atualizado_em": "2026-11-28T02:24:02-03:00",
     "publicado_por": "Italo Alves - Sênior Ilegal",
     "moeda": "BRL",
     "aviso": "Preços referentes exclusivamente à economia fictícia do High Roleplay / FiveM.",
@@ -835,7 +835,7 @@
       "item": "RASTREADOR DE RADAR",
       "parceria": 14000,
       "pista": 17500,
-      "status": "ativo",
+      "status": "inativo",
       "destaque": false,
       "ordem": 30,
       "imagem": "radardetector-s3.png",
@@ -850,7 +850,7 @@
       "item": "RASTREADOR VEICULAR",
       "parceria": 12000,
       "pista": 15000,
-      "status": "inativo",
+      "status": "ativo",
       "destaque": false,
       "ordem": 31,
       "imagem": "rastreador-s3.png",
@@ -1169,6 +1169,26 @@
     ]
   },
   "historico": [
+    {
+      "em": "2026-11-28T02:24:02-03:00",
+      "por": "Italo Alves - Sênior Ilegal",
+      "mudancas": [
+        {
+          "tipo": "novo",
+          "categoria": "MECÂNICA ILEGAL",
+          "item": "RASTREADOR VEICULAR",
+          "parceria": 12000,
+          "pista": 15000
+        },
+        {
+          "tipo": "removido",
+          "categoria": "MECÂNICA ILEGAL",
+          "item": "RASTREADOR DE RADAR",
+          "parceria_antes": 14000,
+          "pista_antes": 17500
+        }
+      ]
+    },
     {
       "em": "2026-11-28T02:20:13-03:00",
       "por": "Italo Alves - Sênior Ilegal",
