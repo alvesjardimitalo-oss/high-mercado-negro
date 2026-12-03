@@ -2,7 +2,7 @@
   "meta": {
     "titulo": "Mercado Negro",
     "subtitulo": "High Roleplay",
-    "atualizado_em": "2026-11-28T02:24:02-03:00",
+    "atualizado_em": "2026-12-02T21:22:38-03:00",
     "publicado_por": "Italo Alves - Sênior Ilegal",
     "moeda": "BRL",
     "aviso": "Preços referentes exclusivamente à economia fictícia do High Roleplay / FiveM.",
@@ -75,7 +75,7 @@
       "item": "TEC-9",
       "parceria": 100000,
       "pista": 120000,
-      "status": "inativo",
+      "status": "ativo",
       "destaque": false,
       "ordem": 5,
       "imagem": "tec9.png",
@@ -1169,6 +1169,19 @@
     ]
   },
   "historico": [
+    {
+      "em": "2026-12-02T21:22:38-03:00",
+      "por": "Italo Alves - Sênior Ilegal",
+      "mudancas": [
+        {
+          "tipo": "novo",
+          "categoria": "ARMAS",
+          "item": "TEC-9",
+          "parceria": 100000,
+          "pista": 120000
+        }
+      ]
+    },
     {
       "em": "2026-11-28T02:24:02-03:00",
       "por": "Italo Alves - Sênior Ilegal",
