@@ -2,7 +2,7 @@
   "meta": {
     "titulo": "Mercado Negro",
     "subtitulo": "High Roleplay",
-    "atualizado_em": "2026-12-03T00:04:02-03:00",
+    "atualizado_em": "2026-12-14T18:49:54-03:00",
     "publicado_por": "Italo Alves - Sênior Ilegal",
     "moeda": "BRL",
     "aviso": "Preços referentes exclusivamente à economia fictícia do High Roleplay / FiveM.",
@@ -370,8 +370,8 @@
       "item": "LOCKPICK ++",
       "parceria": 10000,
       "pista": 12500,
-      "status": "inativo",
-      "destaque": false,
+      "status": "ativo",
+      "destaque": true,
       "ordem": 50,
       "imagem": "lockpickplus.png",
       "variacao": {
@@ -970,8 +970,8 @@
       "item": "C4 ++",
       "parceria": 12000,
       "pista": 15000,
-      "status": "inativo",
-      "destaque": false,
+      "status": "ativo",
+      "destaque": true,
       "ordem": 39,
       "imagem": "c4premium.png",
       "variacao": {
@@ -1151,7 +1151,7 @@
         "maquina": 30,
         "lavagem": 20,
         "cliente": 50,
-        "ativo": false,
+        "ativo": true,
         "imagem": "dollar.png",
         "texto": "30% da máquina | 20% da lavagem | 50% do cliente"
       },
@@ -1162,13 +1162,33 @@
         "maquina": 15,
         "lavagem": 10,
         "cliente": 75,
-        "ativo": false,
+        "ativo": true,
         "imagem": "dirtywetdollar.png",
         "texto": "15% da máquina | 10% da lavagem | 75% do cliente"
       }
     ]
   },
   "historico": [
+    {
+      "em": "2026-12-14T18:49:54-03:00",
+      "por": "Italo Alves - Sênior Ilegal",
+      "mudancas": [
+        {
+          "tipo": "novo",
+          "categoria": "DESMANCHE",
+          "item": "LOCKPICK ++",
+          "parceria": 10000,
+          "pista": 12500
+        },
+        {
+          "tipo": "novo",
+          "categoria": "MUNIÇÃO",
+          "item": "C4 ++",
+          "parceria": 12000,
+          "pista": 15000
+        }
+      ]
+    },
     {
       "em": "2026-12-03T00:04:02-03:00",
       "por": "Italo Alves - Sênior Ilegal",
